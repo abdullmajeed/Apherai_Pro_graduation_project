@@ -1,0 +1,101 @@
+age,income,credit_score,employment_type,years_employed,education_level,num_dependents,existing_debt,previous_default,loan_approved
+35,65000,720,Full-time,8,Bachelor,1,5000,No,1
+28,42000,580,Part-time,3,High School,0,12000,No,0
+45,85000,780,Full-time,15,Master,2,8000,No,1
+52,95000,810,Full-time,20,PhD,1,3000,No,1
+31,38000,490,Unemployed,,High School,2,18000,Yes,0
+29,55000,650,Full-time,5,Bachelor,0,7000,No,1
+41,72000,740,Full-time,12,Master,3,11000,No,1
+37,48000,610,Part-time,6,Bachelor,1,9000,No,0
+56,88000,790,Full-time,25,PhD,0,2000,No,1
+24,32000,520,Part-time,2,High School,0,15000,No,0
+33,61000,690,Full-time,7,Bachelor,2,6500,No,1
+49,78000,760,Full-time,18,Master,1,4000,No,1
+26,44000,570,Self-employed,3,High School,1,13000,Yes,0
+38,69000,710,Full-time,10,Bachelor,2,7500,No,1
+44,82000,775,Full-time,14,Master,0,3500,No,1
+30,47000,620,Full-time,4,Bachelor,1,10000,No,1
+22,28000,480,Part-time,1,High School,0,20000,Yes,0
+55,91000,800,Full-time,22,PhD,2,1500,No,1
+36,58000,680,Full-time,8,Bachelor,3,8000,No,0
+43,76000,750,Self-employed,11,Master,1,5500,No,1
+27,36000,540,Unemployed,,High School,2,16000,Yes,0
+50,86000,785,Full-time,19,Master,0,3000,No,1
+34,63000,700,Full-time,9,Bachelor,1,6000,No,1
+46,80000,770,Full-time,16,Master,2,4500,No,1
+25,39000,555,Part-time,2,High School,0,14500,No,0
+40,71000,730,Full-time,11,Bachelor,3,9500,No,1
+53,93000,805,Full-time,21,PhD,1,2500,No,1
+32,54000,665,Full-time,6,Bachelor,2,7000,No,1
+28,41000,575,Part-time,3,High School,1,13500,Yes,0
+47,79000,760,Self-employed,15,Master,0,4000,No,1
+39,67000,715,Full-time,10,Bachelor,2,7200,No,1
+23,30000,505,Unemployed,,High School,0,17500,Yes,0
+57,89000,795,Full-time,24,PhD,1,2000,No,1
+42,74000,745,Full-time,13,Master,2,5000,No,1
+35,60000,685,Full-time,8,Bachelor,1,6800,No,1
+29,43000,590,Part-time,3,High School,2,12500,No,0
+48,83000,778,Full-time,17,Master,0,3200,No,1
+54,290000,802,Full-time,23,PhD,1,1800,No,1
+31,50000,640,Full-time,5,Bachelor,3,9000,No,0
+37,66000,708,Full-time,9,Bachelor,1,7100,No,1
+44,77000,755,Self-employed,12,Master,2,4800,No,1
+26,35000,535,Unemployed,,High School,1,15500,Yes,0
+51,87000,788,Full-time,20,Master,0,2800,No,1
+33,57000,672,Full-time,7,Bachelor,2,6300,No,1
+41,73000,738,Full-time,12,Master,1,5300,No,1
+24,29000,495,Part-time,1,High School,0,19500,Yes,0
+58,92000,808,Full-time,25,PhD,0,1200,No,1
+36,62000,695,Full-time,9,Bachelor,3,7800,No,0
+45,81000,773,Full-time,15,Master,1,3800,No,1
+30,46000,615,Full-time,4,Bachelor,2,10500,No,1
+27,37000,548,Self-employed,2,High School,1,14000,No,0
+52,88000,792,Full-time,21,PhD,1,2200,No,1
+38,68000,712,Full-time,10,Bachelor,2,7300,No,1
+43,75000,748,Full-time,14,Master,0,5100,No,1
+22,27000,475,Unemployed,,High School,2,21000,Yes,0
+49,84000,781,Full-time,18,Master,1,3100,No,1
+34,59000,678,Full-time,8,Bachelor,3,7600,No,0
+40,70000,728,Full-time,11,Bachelor,2,9200,No,1
+56,310000,798,Full-time,23,PhD,0,1700,No,1
+29,44000,585,Part-time,3,High School,1,12800,Yes,0
+47,80000,763,Self-employed,16,Master,1,4200,No,1
+32,52000,655,Full-time,6,Bachelor,2,7400,No,1
+25,33000,525,Part-time,2,High School,0,16000,No,0
+53,91000,803,Full-time,22,PhD,1,1900,No,1
+39,67000,718,Full-time,10,Bachelor,3,8100,No,1
+46,79000,758,Full-time,15,Master,2,4600,No,1
+28,40000,568,Unemployed,,High School,1,14200,Yes,0
+55,89000,793,Full-time,24,PhD,0,1600,No,1
+35,61000,692,Full-time,8,Bachelor,1,6600,No,1
+42,74000,742,Full-time,13,Master,2,5200,No,1
+23,31000,512,Part-time,1,High School,0,18500,Yes,0
+50,85000,783,Full-time,19,Master,1,3300,No,1
+37,65000,705,Full-time,9,Bachelor,2,7900,No,0
+44,78000,752,Self-employed,14,Master,0,4900,No,1
+31,48000,628,Full-time,5,Bachelor,3,9700,No,0
+57,92000,807,Full-time,25,PhD,1,1400,No,1
+33,56000,670,Full-time,7,Bachelor,2,6200,No,1
+48,83000,776,Full-time,17,Master,0,3400,No,1
+26,36000,542,Unemployed,,High School,2,15200,Yes,0
+54,265000,801,Full-time,22,PhD,1,2000,No,1
+41,72000,735,Full-time,12,Master,3,9800,No,0
+36,63000,698,Full-time,9,Bachelor,1,7000,No,1
+29,42000,578,Part-time,3,High School,1,13200,No,0
+51,87000,786,Full-time,20,Master,0,2900,No,1
+38,68000,714,Full-time,10,Bachelor,2,7400,No,1
+45,81000,770,Full-time,15,Master,1,3900,No,1
+24,28000,488,Unemployed,,High School,0,20500,Yes,0
+58,93000,809,Full-time,25,PhD,0,1100,No,1
+35,60000,688,Full-time,8,Bachelor,3,8300,No,0
+43,76000,748,Self-employed,13,Master,2,5000,No,1
+27,38000,552,Part-time,2,High School,1,14800,No,0
+52,89000,795,Full-time,21,PhD,1,2100,No,1
+40,71000,730,Full-time,11,Bachelor,2,9000,No,1
+32,53000,660,Full-time,6,Bachelor,1,7100,No,1
+47,80000,762,Full-time,16,Master,0,4300,No,1
+22,26000,470,Unemployed,,High School,2,22000,Yes,0
+56,91000,799,Full-time,24,PhD,1,1800,No,1
+30,45000,612,Full-time,4,Bachelor,2,10800,No,1
+39,69000,722,Full-time,10,Bachelor,1,7600,No,1
+28,41000,572,Part-time,3,High School,2,13800,Yes,0
