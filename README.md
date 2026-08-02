@@ -13,7 +13,7 @@
 ## Useful Links
 
 - 🎥 **Demo Video:** [Watch the ApherAI Pro demonstration](https://youtu.be/VXaMLW4Cy5o?si=sq_cuB1raOAVPuOT)
-- 💻 **Download Application:** [Download ApherAI Pro](APPLICATION_DOWNLOAD_LINK)
+- 💻 **Download Application:** [Download ApherAI Pro](https://drive.google.com/file/d/1TRa4sZQzXUJE0IyeBnFxwMOAinZ0efIM/view?usp=drive_link)
 - 📄 **Project Report:** [Read the Full Project Report](https://github.com/abdullmajeed/ApherAI_Pro/blob/main/docs/Apherai_Pro%20report.pdf)
 
 ---
@@ -356,7 +356,7 @@ ApherAI Pro Desktop Application
 
 Watch the full project demonstration:
 
-[![ApherAI Pro Demo](images/video-thumbnail.png)](https://youtu.be/VXaMLW4Cy5o?si=sq_cuB1raOAVPuOT)
+[ApherAI Pro Demo](https://youtu.be/VXaMLW4Cy5o?si=sq_cuB1raOAVPuOT)
 
 The video demonstrates:
 
@@ -392,23 +392,13 @@ In the final platform, the complete workflow was successfully executed from data
 
 
 
-## Project Team
-
-- Abdulmajeed Fathi Alremali
-- Mert Özdemir
-- Yaren Dinç
-- Bekir Berk Yıldırım
-
-### Advisor
-
-- Doç. Dr. Hilal Arslan
 
 ### Academic Information
 
 - **University:** Ankara Yıldırım Beyazıt University
 - **Faculty:** Engineering and Natural Sciences
 - **Department:** Software Engineering
-- **Project:** Graduation Project II
+- **Advisor:** Doç. Dr. Hilal Arslan
 - **Year:** 2026
 
 ---
