@@ -10,6 +10,14 @@
 
 ---
 
+## Useful Links
+
+- 🎥 **Demo Video:** [Watch the ApherAI Pro demonstration](https://youtu.be/VXaMLW4Cy5o?si=Rx-cTU2fTTihzjDn)
+- 💻 **Download Application:** [Download ApherAI Pro](APPLICATION_DOWNLOAD_LINK)
+- 📄 **Project Report:** [Read the Full Project Report](docs/ApherAI-Project-Report.pdf)
+
+---
+
 ## About ApherAI Pro
 
 **ApherAI Pro** is an end-to-end machine learning and Explainable AI platform designed to simplify the complete workflow of tabular classification projects.
