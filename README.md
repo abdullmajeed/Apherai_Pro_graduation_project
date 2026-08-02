@@ -5,15 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/VXaMLW4Cy5o?si=Rx-cTU2fTTihzjDn">
-    <img src="https://img.shields.io/badge/Watch-Demo-red?style=for-the-badge&logo=youtube">
-  </a>
-  <a href="APPLICATION_DOWNLOAD_LINK">
-    <img src="https://img.shields.io/badge/Download-Application-blue?style=for-the-badge&logo=windows">
-  </a>
-  <a href="docs/ApherAI-Project-Report.pdf">
-    <img src="https://img.shields.io/badge/Read-Project_Report-green?style=for-the-badge&logo=adobeacrobatreader">
-  </a>
+  <img src="Images/apherai-poster.png" alt="ApherAI Pro Project Poster" width="850">
 </p>
 
 ---
