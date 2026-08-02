@@ -424,7 +424,7 @@ The complete graduation project report includes:
 - Testing and validation
 - Results and future improvements
 
-### [Read the Full Project Report](docs/ApherAI-Project-Report.pdf)
+### [Read the Full Project Report](docs/Apherai_Pro report.pdf)
 
 ---
 
