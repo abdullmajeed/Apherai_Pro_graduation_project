@@ -12,7 +12,7 @@
 
 ## Useful Links
 
-- 🎥 **Demo Video:** [Watch the ApherAI Pro demonstration](https://youtu.be/VXaMLW4Cy5o?si=Rx-cTU2fTTihzjDn)
+- 🎥 **Demo Video:** [Watch the ApherAI Pro demonstration]([https://youtu.be/VXaMLW4Cy5o?si=Rx-cTU2fTTihzjDn](https://youtu.be/VXaMLW4Cy5o?si=sq_cuB1raOAVPuOT))
 - 💻 **Download Application:** [Download ApherAI Pro](APPLICATION_DOWNLOAD_LINK)
 - 📄 **Project Report:** [Read the Full Project Report](https://github.com/abdullmajeed/ApherAI_Pro/blob/main/docs/Apherai_Pro%20report.pdf)
 
@@ -356,7 +356,7 @@ ApherAI Pro Desktop Application
 
 Watch the full project demonstration:
 
-[![ApherAI Pro Demo](images/video-thumbnail.png)](https://youtu.be/VXaMLW4Cy5o?si=Rx-cTU2fTTihzjDn)
+[![ApherAI Pro Demo](images/video-thumbnail.png)]([https://youtu.be/VXaMLW4Cy5o?si=Rx-cTU2fTTihzjDn](https://youtu.be/VXaMLW4Cy5o?si=sq_cuB1raOAVPuOT))
 
 The video demonstrates:
 
