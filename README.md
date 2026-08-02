@@ -14,7 +14,7 @@
 
 - 🎥 **Demo Video:** [Watch the ApherAI Pro demonstration](https://youtu.be/VXaMLW4Cy5o?si=Rx-cTU2fTTihzjDn)
 - 💻 **Download Application:** [Download ApherAI Pro](APPLICATION_DOWNLOAD_LINK)
-- 📄 **Project Report:** [Read the Full Project Report](docs/ApherAI-Project-Report.pdf)
+- 📄 **Project Report:** [Read the Full Project Report](https://github.com/abdullmajeed/ApherAI_Pro/blob/main/docs/Apherai_Pro%20report.pdf)
 
 ---
 
@@ -348,35 +348,7 @@ ApherAI Pro Desktop Application
 
 ---
 
-## Project Structure
 
-```text
-ApherAI-Pro/
-│
-├── README.md
-│
-├── LICENSE
-│
-├── docs/
-│   └── ApherAI-Project-Report.pdf
-│
-├── images/
-│   ├── project-cover.png
-│   ├── workflow.png
-│   ├── upload-page.png
-│   ├── validation-page.png
-│   ├── training-page.png
-│   ├── results-page.png
-│   ├── shap-page.png
-│   ├── lime-page.png
-│   └── dice-page.png
-│
-├── ApherAI-Frontend/
-│   └── React and Electron source code
-│
-└── ApherAI_Backend/
-    └── Django REST backend source code
-```
 
 ---
 
@@ -399,42 +371,7 @@ The video demonstrates:
 
 ---
 
-## Download the Application
 
-The packaged desktop version of ApherAI Pro can be downloaded from the link below:
-
-### [Download ApherAI Pro](APPLICATION_DOWNLOAD_LINK)
-
-The desktop package includes:
-
-- Electron frontend
-- Packaged Django backend
-- Required machine learning libraries
-- Local application workflow
-
-> Windows may display a security warning because the application is not distributed using a commercial code-signing certificate.
-
----
-
-## Project Report
-
-The complete graduation project report includes:
-
-- Clinical and research background
-- Related work
-- Phase I machine learning study
-- Dataset and preprocessing methodology
-- Model comparison and evaluation
-- Software requirements
-- System architecture
-- Implementation details
-- Explainable AI methods
-- Testing and validation
-- Results and future improvements
-
-### [Read the Full Project Report](docs/Apherai_Pro report.pdf)
-
----
 
 ## Results
 
@@ -453,20 +390,7 @@ In the final platform, the complete workflow was successfully executed from data
 
 ---
 
-## Future Improvements
 
-- Database integration and workflow history
-- Regression support
-- Bayesian hyperparameter optimization
-- Additional explainability methods
-- External dataset validation
-- Automated model recommendation
-- Multi-source data support
-- User accounts and project management
-- Cloud and collaborative deployment
-- More comprehensive automated testing
-
----
 
 ## Project Team
 
@@ -489,13 +413,6 @@ In the final platform, the complete workflow was successfully executed from data
 
 ---
 
-## Disclaimer
-
-ApherAI Pro is a research-oriented workflow automation prototype.
-
-It is not a certified medical device and should not be used independently for clinical diagnosis, treatment decisions, or patient management.
-
----
 
 ## License
 
